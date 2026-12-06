@@ -6,49 +6,48 @@
   <title>P3471 - Article 2</title>
 
   <style>
-    body {
-      margin: 0;
-      background: #f3f5f8;
-      color: #263238;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.7;
-    }
+.top-bar {
+  background: #8A8D8F;
+  color: #fff;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
 
-    main {
-      width: min(calc(100% - 2rem), 1100px);
-      margin: 2rem auto;
-      padding: clamp(1.25rem, 4vw, 3rem);
-      background: #fff;
-      border-radius: 12px;
-      box-sizing: border-box;
-    }
+.top-bar h1 {
+  margin: 0;
+  font-size: 1.25rem;
+}
 
-    h1 {
-      color: #8f1838;
-      text-align: center;
-    }
+.article-navigation {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: right;
+  box-sizing: border-box;
+}
 
-    a {
-      color: #8f1838;
-      font-weight: bold;
-    }
-  </style>
-</head>
+.article-navigation a {
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
 
-<body>
-  <main>
-    <nav>
-      <a href="index.html">← Back to Story 1</a>
-    </nav>
+.main-content {
+  box-sizing: border-box;
+  width: min(calc(100% - 2rem), 1100px);
+  margin: 2rem auto;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgb(0 0 0 / 8%);
+}
 
-    <article>
-      <h1>Article 2</h1>
-
-      margin-top: 0;
-      color: #f54e8b;
-      font-size: clamp(2rem, 5vw, 3rem);
-      line-height: 1.2;
-      text-align: center;
+@media (max-width: 600px) {
+  .main-content {
+    width: calc(100% - 1rem);
+    margin: 1rem auto;
+    padding: 1rem;
+  }
+}
 
         }
 
